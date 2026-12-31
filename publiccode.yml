@@ -1,0 +1,55 @@
+publiccodeYmlVersion: "0.8"
+name: Python venv Package GitHub Action
+url: https://github.com/minvws/action-python-venv-package
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Python venv Package GitHub Action
+    shortDescription: >-
+      GitHub Action that packages a Python venv with the project requirements
+      installed as a build artifact.
+    longDescription: |
+      This reusable GitHub Action creates a Python virtual environment (venv)
+      for a given Python version, installs the requirements of the project into
+      it and publishes it as a .tar.gz build artifact. Requirements are read
+      from a requirements.txt file; when the project uses Poetry or uv, the
+      requirements are first exported from poetry.lock or uv.lock. Git
+      requirements can be installed separately from regular package
+      requirements. The venv is cached between runs and the package contains a
+      version.json file with the release version and git commit.
+    features:
+      - Creates a Python venv for a configurable Python version
+      - Installs requirements from requirements.txt, poetry.lock or uv.lock
+      - Optionally splits git requirements from regular package requirements
+      - Caches the venv between workflow runs
+      - Uploads the venv as a versioned .tar.gz artifact
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
